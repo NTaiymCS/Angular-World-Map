@@ -1,46 +1,44 @@
 # Interactive World Map
 
-An interactive Angular application created as part of my Bachelor’s degree in Software Engineering at Western Governors University.
+An Angular application with an SVG world map. Selecting a country loads country information and GDP-per-capita data from the World Bank API.
 
-## Overview
+## What it includes
 
-This project uses Angular and TypeScript to create an interactive world map. The application connects to the World Bank API to retrieve country information and presents the information through the map interface.
+- An interactive SVG map with selectable countries
+- Country information from the World Bank API
+- GDP-per-capita data used to shade countries on the map
+- An Angular service for the API requests
 
 ## Technologies
 
 - Angular
 - TypeScript
-- HTML
-- CSS
-- World Bank API
-- REST API integration
+- HTML and CSS
 - SVG
+- World Bank REST API
 
-## What I Worked On
-
-- Built Angular components
-- Created an interactive SVG-based world map
-- Connected the application to the World Bank API
-- Retrieved and displayed country information
-- Used TypeScript services for API communication
-- Styled the application with CSS
-
-## Running the Project
+## Run locally
 
 Install dependencies:
 
 ```bash
-npm install
+npm ci
 ```
 
 Start the development server:
 
 ```bash
-ng serve
+npm start
 ```
 
-Then open the local address shown by Angular in your browser.
+Create a production build:
 
-## School Project
+```bash
+npm run build
+```
 
-Western Governors University — Software Engineering
+The map needs an internet connection to retrieve current data from the World Bank API.
+
+## Live version
+
+[Open the deployed map](https://ntaiymcs.github.io/Angular-World-Map/).
